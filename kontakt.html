@@ -2,6 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="UTF-8">
+<meta name="theme-color" content="#b21e28">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kontakt - OG-MET Ogrodnik</title>
 <meta name="description" content="Kontakt OG-MET Ogrodnik - Wandów 22, 21-426 Wandów">
@@ -19,100 +20,156 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=abe8d98e">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=kmk1">
 </head>
+
 <body>
 
-<header class="nav">
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="tb-left">
+      <span class="tb-item"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg> Wandów · powiat łukowski i okolice</span>
+      <span class="tb-item tb-extra"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4-7 7Z"/></svg> Bezpłatna wycena, transport i montaż</span>
+    </div>
+    <div class="tb-right">
+      <a class="tb-item tb-extra" href="mailto:r.ogrodnik98@gmail.com"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg> r.ogrodnik98@gmail.com</a>
+      <a class="tb-item tb-phone" href="tel:+48503168373"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z"/></svg> +48 503 168 373</a>
+    </div>
+  </div>
+</div>
+
+<header class="nav" id="nav">
   <div class="wrap nav-inner">
-    <a class="brand brand-has-logo" href="index.html"><img class="brand-logo" src="img/logo.jpg" alt="OG-MET Ogrodnik" width="720" height="720" decoding="async"></a>
-    <nav class="nav-links">
+    <a class="brand" href="index.html" aria-label="OG-MET Ogrodnik - strona główna">
+      <img class="brand-logo" src="img/logo-znak.jpg" alt="OG-MET Ogrodzenia - logo" width="300" height="300" decoding="async">
+      <span class="brand-txt"><b>OG-MET</b><span class="sub">Ogrodzenia · Wandów</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Strona główna</a>
+      <a href="o-nas.html">O nas</a>
       <a href="oferta.html">Oferta</a>
       <a href="realizacje.html">Realizacje</a>
-      <a href="o-nas.html">O nas</a>
-      <a href="kontakt.html" class="active" aria-current="page">Kontakt</a>
-      <a href="tel:+48503168373" class="btn btn-accent">Zadzwoń +48 503 168 373</a>
+      <a href="kontakt.html" class="active">Kontakt</a>
+      <a href="kontakt.html" class="btn btn-accent nav-cta">Bezpłatna wycena</a>
     </nav>
-    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="nav-toggle" id="navToggle" aria-label="Otwórz menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<main>
+<main id="top">
+
 <section class="pagehead">
-  <img src="img/about.jpg" alt="OG-MET Ogrodnik - Zapytaj o wycenę" width="1944" height="1416" decoding="async">
+  <img src="img/about.jpg" alt="Brama kuta z motywem liści na tle zachodu słońca" width="1944" height="1416" decoding="async">
   <div class="wrap">
     <span class="eyebrow">Kontakt</span>
-    <h1>Zapytaj o wycenę</h1>
-    <p>Odpowiemy na pytania i przygotujemy wycenę.</p>
+    <h1>Kontakt - zapytaj o bezpłatną wycenę</h1>
+    <p>Napisz albo wybierz nasz numer. Odpowiemy na pytania i przygotujemy wycenę.</p>
   </div>
 </section>
-<section>
-  <div class="wrap contact-grid">
-    <div class="reveal">
-      <span class="eyebrow">Dane kontaktowe</span>
-      <h2 style="margin:var(--space-4) 0 var(--space-6)">OG-MET Ogrodnik</h2>
-      <div class="info-list">
-        <div class="info-row"><div class="ic"><svg class="ico-tel" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z" fill="currentColor"/></svg></div><div><div class="lbl">Telefon</div><a class="val" href="tel:+48503168373">+48 503 168 373</a></div></div>
-        <div class="info-row"><div class="ic"><svg class="ico-mail" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.2" y="5.5" width="17.6" height="13" rx="1.6" stroke="currentColor" stroke-width="1.6"/><path d="M4 7l8 6 8-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><div class="lbl">E-mail</div><a class="val" href="mailto:r.ogrodnik98@gmail.com">r.ogrodnik98@gmail.com</a></div></div>
-        <div class="info-row"><div class="ic"><svg class="ico-pin" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" fill="none"/><circle cx="12" cy="9.5" r="2.4" fill="currentColor"/></svg></div><div><div class="lbl">Adres</div><div class="val">Wandów 22, 21-426 Wandów</div></div></div>
-      </div>
+<nav class="crumbs" aria-label="okruszki"><div class="wrap crumbs-inner">
+  <a href="index.html">Strona główna</a><span class="sep">/</span>
+  <span aria-current="page">Kontakt</span>
+</div></nav>
+
+<section class="contact" id="kontakt">
+  <div class="wrap">
+    <div class="head center reveal">
+      <span class="eyebrow">Napisz lub zadzwoń</span>
+      <h2>Zamów bezpłatną wycenę ogrodzenia</h2>
+      <p>Zostaw kontakt w formularzu. Oddzwonimy i ustalimy, czego potrzebujesz.</p>
     </div>
-    <div class="reveal">
-      <form class="form" action="https://formsubmit.co/r.ogrodnik98@gmail.com" method="POST">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <a class="ci-row" href="tel:+48503168373">
+          <span class="ci-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z"/></svg></span>
+          <span><span class="ci-lab">Telefon</span><span class="ci-val">+48 503 168 373</span></span>
+        </a>
+        <a class="ci-row" href="mailto:r.ogrodnik98@gmail.com">
+          <span class="ci-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg></span>
+          <span><span class="ci-lab">E-mail</span><span class="ci-val">r.ogrodnik98@gmail.com</span></span>
+        </a>
+        <div class="ci-row">
+          <span class="ci-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg></span>
+          <span><span class="ci-lab">Adres</span><span class="ci-val">Wandów 22, 21-426 Wandów</span></span>
+        </div>
+        <div class="ci-row">
+          <span class="ci-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3l-.16.03L15 5.1 9 3 3.36 4.9c-.21.07-.36.25-.36.48V20.5c0 .28.22.5.5.5l.16-.03L9 18.9l6 2.1 5.64-1.9c.21-.07.36-.25.36-.48V3.5c0-.28-.22-.5-.5-.5ZM15 19l-6-2.11V5l6 2.11V19Z"/></svg></span>
+          <span><span class="ci-lab">Obszar działania</span><span class="ci-val">Powiat łukowski, siedlecki, garwoliński, miński i rycki</span></span>
+        </div>
+        <a href="tel:+48503168373" class="btn btn-accent btn-lg ci-callbtn">Zadzwoń teraz <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+
+      <form class="contact-form reveal" action="https://formsubmit.co/r.ogrodnik98@gmail.com" method="POST" aria-label="Formularz zapytania o wycenę">
         <input type="hidden" name="_subject" value="Zapytanie ze strony OG-MET Ogrodnik">
         <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="_template" value="table">
-        <div class="fld"><label for="name">Imię / firma</label><input id="name" name="name" type="text" placeholder="np. Jan Kowalski" required></div>
-        <div class="fld"><label for="email">E-mail</label><input id="email" name="email" type="email" placeholder="adres@email.pl" required></div>
-        <div class="fld"><label for="phone">Telefon</label><input id="phone" name="phone" type="tel" placeholder="+48 ..."></div>
-        <div class="fld"><label for="msg">Czego dotyczy zapytanie?</label><textarea id="msg" name="message" placeholder="Napisz krótko, w czym możemy pomóc" required></textarea></div>
-        <button type="submit" class="btn btn-accent" style="width:100%;justify-content:center">Wyślij zapytanie <span class="arr">→</span></button>
-        <p class="note">Wiadomość trafi bezpośrednio do nas. Można też zadzwonić: +48 503 168 373.</p>
+        <p class="cf-title">Zapytaj o wycenę</p>
+        <label>Imię i nazwisko<input type="text" name="name" required placeholder="Jan Kowalski" autocomplete="name"></label>
+        <label>Telefon<input type="tel" name="phone" required placeholder="np. 600 000 000" autocomplete="tel"></label>
+        <label>E-mail (opcjonalnie)<input type="email" name="email" placeholder="np. jan@kowalski.pl" autocomplete="email"></label>
+        <label>Czego dotyczy zapytanie?<textarea name="message" rows="4" placeholder="Np. ogrodzenie z profili na podmurówce, brama przesuwna z furtką, balustrada na taras..."></textarea></label>
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Wyślij zapytanie</button>
+        <p class="cf-note">Wiadomość trafi bezpośrednio do nas. Wolisz rozmowę? Nasz numer: +48 503 168 373.</p>
       </form>
     </div>
+
+    <div class="map reveal"><iframe title="OG-MET Ogrodnik - Wandów na mapie" src="https://maps.google.com/maps?q=51.8542356%2C22.0690199&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <p class="map-link reveal"><a href="https://www.google.com/maps/search/?api=1&query=51.8542356%2C22.0690199" target="_blank" rel="noopener">Zobacz dojazd w Google Maps &rarr;</a></p>
   </div>
 </section>
-<section style="padding-top:0">
-  <div class="wrap reveal">
-    <iframe class="map" title="OG-MET Ogrodnik - Wandów" src="https://maps.google.com/maps?q=51.8542356%2C22.0690199&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  </div>
-</section>
+
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <div class="name">OG-MET Ogrodnik</div>
-        <p>Montujemy ogrodzenia metalowe, panelowe i kute oraz bramy wjazdowe. Przywozimy gotowe elementy i stawiamy je u Ciebie, w powiecie łukowskim i sąsiednich.</p>
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <div class="foot-brand-lock">
+        <span class="foot-logo"><img src="img/logo-znak.jpg" alt="OG-MET Ogrodzenia" width="300" height="300" loading="lazy" decoding="async"></span>
+        <span><b>OG-MET</b><small>Ogrodnik · Wandów</small></span>
       </div>
-      <div class="foot-col">
-        <h4>Nawigacja</h4>
-        <a href="oferta.html">Oferta</a>
-        <a href="realizacje.html">Realizacje</a>
-        <a href="o-nas.html">O nas</a>
-        <a href="kontakt.html">Kontakt</a>
-      </div>
-      <div class="foot-col">
-        <h4>Kontakt</h4>
-        <a href="tel:+48503168373">+48 503 168 373</a>
-        <a href="mailto:r.ogrodnik98@gmail.com">r.ogrodnik98@gmail.com</a>
-        <p>Wandów 22, 21-426 Wandów</p>
+      <p>Ogrodzenia metalowe, panelowe i kute, bramy wjazdowe, balustrady i spawanie. Transport elementów i montaż u klienta.</p>
       <div class="foot-soc">
         <a class="soc" href="https://www.facebook.com/ogmet22/" target="_blank" rel="noopener" aria-label="Facebook - OG-MET Ogrodnik"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" fill="currentColor"/></svg></a>
       </div>
-      </div>
     </div>
-    <div class="foot-bot">
-      <span>© 2026 OG-MET Ogrodnik</span>
-      <span>Projekt strony: <a class="foot-credit" href="https://impulseo.pl" target="_blank" rel="noopener">Impulseo</a></span>
+    <div class="foot-col">
+      <h3>Oferta</h3>
+      <a href="oferta.html#montaz">Montaż ogrodzeń</a>
+      <a href="oferta.html#nowoczesne">Ogrodzenia nowoczesne</a>
+      <a href="oferta.html#kute">Ogrodzenia kute</a>
+      <a href="oferta.html#bramy">Bramy wjazdowe</a>
+      <a href="oferta.html#balustrady">Balustrady metalowe</a>
+      <a href="oferta.html#spawanie">Spawanie i serwis bram</a>
+    </div>
+    <div class="foot-col">
+      <h3>Firma</h3>
+      <a href="index.html">Strona główna</a>
+      <a href="o-nas.html">O nas</a>
+      <a href="realizacje.html">Realizacje</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+    <div class="foot-col">
+      <h3>Kontakt</h3>
+      <a href="tel:+48503168373">+48 503 168 373</a>
+      <a href="mailto:r.ogrodnik98@gmail.com">r.ogrodnik98@gmail.com</a>
+      <span class="foot-plain">Wandów 22<br>21-426 Wandów</span>
+      <span class="foot-plain">Powiat łukowski i okolice</span>
     </div>
   </div>
+  <div class="wrap foot-bot">
+    <span>© 2026 OG-MET Ogrodnik · NIP 825-221-39-69</span>
+    <span class="foot-credit">Projekt strony: <a href="https://impulseo.pl" target="_blank" rel="noopener">Impulseo</a></span>
+  </div>
 </footer>
-<div class="sticky-call"><a class="sc-call" href="tel:+48503168373"><svg class="ico-tel" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z" fill="currentColor"/></svg> Zadzwoń</a><a class="sc-quote" href="kontakt.html">Zadzwoń teraz</a></div>
+
+<div class="sticky-call">
+  <a class="sc-call" href="tel:+48503168373"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z"/></svg> Zadzwoń</a>
+  <a class="sc-quote" href="kontakt.html">Bezpłatna wycena</a>
+</div>
+
 <div class="demo-wazne" data-do="2026-12-06" data-cykl="3" hidden><svg class="dw-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.6" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.2V12l3.3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="dw-txt"></span></div>
 
-<script src="assets/main.js"></script>
+<script src="assets/main.js?v=kmk1"></script>
 </body>
 </html>

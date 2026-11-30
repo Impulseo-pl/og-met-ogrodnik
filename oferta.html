@@ -2,6 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="UTF-8">
+<meta name="theme-color" content="#b21e28">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Oferta - OG-MET Ogrodnik</title>
 <meta name="description" content="OG-MET z Wandowa - ogrodzenia metalowe, panelowe i kute, bramy wjazdowe, balustrady i spawanie. Transport i montaż u klienta, darmowa wycena. Powiat łukowski i okolice. Telefon 503 168 373.">
@@ -19,135 +20,226 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=abe8d98e">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=kmk1">
 </head>
+
 <body>
 
-<header class="nav">
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="tb-left">
+      <span class="tb-item"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg> Wandów · powiat łukowski i okolice</span>
+      <span class="tb-item tb-extra"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4-7 7Z"/></svg> Bezpłatna wycena, transport i montaż</span>
+    </div>
+    <div class="tb-right">
+      <a class="tb-item tb-extra" href="mailto:r.ogrodnik98@gmail.com"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg> r.ogrodnik98@gmail.com</a>
+      <a class="tb-item tb-phone" href="tel:+48503168373"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z"/></svg> +48 503 168 373</a>
+    </div>
+  </div>
+</div>
+
+<header class="nav" id="nav">
   <div class="wrap nav-inner">
-    <a class="brand brand-has-logo" href="index.html"><img class="brand-logo" src="img/logo.jpg" alt="OG-MET Ogrodnik" width="720" height="720" decoding="async"></a>
-    <nav class="nav-links">
-      <a href="oferta.html" class="active" aria-current="page">Oferta</a>
+    <a class="brand" href="index.html" aria-label="OG-MET Ogrodnik - strona główna">
+      <img class="brand-logo" src="img/logo-znak.jpg" alt="OG-MET Ogrodzenia - logo" width="300" height="300" decoding="async">
+      <span class="brand-txt"><b>OG-MET</b><span class="sub">Ogrodzenia · Wandów</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Strona główna</a>
+      <a href="o-nas.html">O nas</a>
+      <a href="oferta.html" class="active">Oferta</a>
       <a href="realizacje.html">Realizacje</a>
-      <a href="o-nas.html">O nas</a>
       <a href="kontakt.html">Kontakt</a>
-      <a href="tel:+48503168373" class="btn btn-accent">Zadzwoń +48 503 168 373</a>
+      <a href="kontakt.html" class="btn btn-accent nav-cta">Bezpłatna wycena</a>
     </nav>
-    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="nav-toggle" id="navToggle" aria-label="Otwórz menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<main>
+<main id="top">
+
 <section class="pagehead">
-  <img src="img/g8.jpg" alt="OG-MET Ogrodnik - Ogrodzenia, bramy, balustrady" width="1600" height="1068" decoding="async">
+  <img src="img/g8.jpg" alt="Ogrodzenie z murowanymi słupkami i metalowymi przęsłami" width="1600" height="1068" decoding="async">
   <div class="wrap">
-    <span class="eyebrow">Co robimy</span>
-    <h1>Ogrodzenia, bramy, balustrady</h1>
-    <p>Napisz albo zadzwoń, czego potrzebujesz. Przygotujemy darmową wycenę, przywieziemy elementy i zamontujemy je na miejscu.</p>
+    <span class="eyebrow">Oferta</span>
+    <h1>Ogrodzenia, bramy i balustrady</h1>
+    <p>Napisz albo zadzwoń, czego potrzebujesz. Przygotujemy darmową wycenę, przywieziemy elementy i zamontujemy je na miejscu.</p>
   </div>
 </section>
-<section>
+<nav class="crumbs" aria-label="okruszki"><div class="wrap crumbs-inner">
+  <a href="index.html">Strona główna</a><span class="sep">/</span>
+  <span aria-current="page">Oferta</span>
+</div></nav>
+
+<section class="services">
   <div class="wrap">
-    <div class="svc-row reveal">
-      <div class="svc-row-art"><img src="img/g2.jpg" alt="Montaż ogrodzeń" loading="lazy" width="1536" height="2048" decoding="async"></div>
-      <div>
-        <span class="num">01</span>
+    <div class="head center reveal">
+      <span class="eyebrow">Zakres usług</span>
+      <h2>Wszystko wokół posesji - w jednym miejscu</h2>
+      <p>Ogrodzenia, bramy, furtki i balustrady z metalu oraz spawanie na zamówienie. Wybierz usługę, żeby przejść do szczegółów.</p>
+    </div>
+    <div class="svc-grid">
+      <a class="svc reveal" href="#montaz">
+        <span class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V8l2-3 2 3v13H4Zm6 0V8l2-3 2 3v13h-4Zm6 0V8l2-3 2 3v13h-4ZM2 10h20v2H2v-2Zm0 6h20v2H2v-2Z"/></svg></span>
         <h3>Montaż ogrodzeń</h3>
-        <p class="muted">Przęsła na podmurówce albo na słupkach, równe linie od bramy po ostatnie przęsło.</p>
-      </div>
-    </div>
-    <div class="svc-row rev reveal">
-      <div class="svc-row-art"><img src="img/g3.jpg" alt="Ogrodzenia nowoczesne" loading="lazy" width="1536" height="2048" decoding="async"></div>
-      <div>
-        <span class="num">02</span>
-        <h3>Ogrodzenia nowoczesne</h3>
-        <p class="muted">Pionowe i poziome profile, panele i wzory łamane, w jednym kolorze z bramą.</p>
-      </div>
-    </div>
-    <div class="svc-row reveal">
-      <div class="svc-row-art"><img src="img/g4.jpg" alt="Ogrodzenia kute" loading="lazy" width="1600" height="1066" decoding="async"></div>
-      <div>
-        <span class="num">03</span>
+        <p>Przęsła na podmurówce albo na słupkach, równe linie od bramy po ostatnie przęsło.</p>
+        <span class="svc-link">Więcej <span class="arr" aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="svc reveal" href="#nowoczesne">
+        <span class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2v18H3V3Zm16 0h2v18h-2V3ZM6 5h12v2.2H6V5Zm0 4h12v2.2H6V9Zm0 4h12v2.2H6V13Zm0 4h12v2.2H6V17Z"/></svg></span>
+        <h3>Ogrodzenia nowoczesne i panelowe</h3>
+        <p>Pionowe i poziome profile, panele i wzory łamane, w jednym kolorze z bramą i furtką.</p>
+        <span class="svc-link">Więcej <span class="arr" aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="svc reveal" href="#kute">
+        <span class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2l2.2 4H7v15H5V6H3.8L6 2Zm6 0l2.2 4H13v15h-2V6H9.8L12 2Zm6 0l2.2 4H19v15h-2V6h-1.2L18 2ZM2 14h20v2H2v-2Z"/></svg></span>
         <h3>Ogrodzenia kute</h3>
-        <p class="muted">Klasyka z kutymi detalami: liście, ślimaki, grot na zakończeniu pręta.</p>
-      </div>
-    </div>
-    <div class="svc-row rev reveal">
-      <div class="svc-row-art"><img src="img/g5.jpg" alt="Bramy wjazdowe" loading="lazy" width="1328" height="968" decoding="async"></div>
-      <div>
-        <span class="num">04</span>
+        <p>Klasyka z kutymi detalami: liście, ślimaki, grot na zakończeniu pręta.</p>
+        <span class="svc-link">Więcej <span class="arr" aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="svc reveal" href="#bramy">
+        <span class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M1.5 4h3v17h-3V4Zm18 0h3v17h-3V4ZM5.5 9.5C7.6 7.2 9.7 6 12 6s4.4 1.2 6.5 3.5V21h-13V9.5Zm2 1.2V19h1.6v-8.3H7.5Zm3.7-1.9V19h1.6V8.8h-1.6Zm3.7 1.9V19h1.6v-8.3h-1.6Z"/></svg></span>
         <h3>Bramy wjazdowe</h3>
-        <p class="muted">Bramy dwuskrzydłowe i przesuwne z furtką w tym samym wzorze, także dla firm.</p>
-      </div>
-    </div>
-    <div class="svc-row reveal">
-      <div class="svc-row-art"><img src="img/g6.jpg" alt="Balustrady metalowe" loading="lazy" width="1400" height="1864" decoding="async"></div>
-      <div>
-        <span class="num">05</span>
+        <p>Bramy dwuskrzydłowe i przesuwne z furtką w tym samym wzorze. Dla firm także bramy przemysłowe.</p>
+        <span class="svc-link">Więcej <span class="arr" aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="svc reveal" href="#balustrady">
+        <span class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v2.2H2V5Zm1 3h2v11H3V8Zm5 0h2v11H8V8Zm5 0h2v11h-2V8Zm5 0h2v11h-2V8ZM2 19h20v2H2v-2Z"/></svg></span>
         <h3>Balustrady metalowe</h3>
-        <p class="muted">Balustrady na schody, taras i balkon, dopasowane do wzoru ogrodzenia.</p>
-      </div>
-    </div>
-    <div class="svc-row rev reveal">
-      <div class="svc-row-art"><img src="img/g7.jpg" alt="Spawanie i serwis bram" loading="lazy" width="1140" height="726" decoding="async"></div>
-      <div>
-        <span class="num">06</span>
-        <h3>Spawanie i serwis bram</h3>
-        <p class="muted">Usługi spawalnicze na zamówienie i serwis bram, które już stoją.</p>
-      </div>
+        <p>Balustrady na schody, taras i balkon, dopasowane do wzoru ogrodzenia.</p>
+        <span class="svc-link">Więcej <span class="arr" aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="svc reveal" href="#spawanie">
+        <span class="svc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4Z"/></svg></span>
+        <h3>Spawanie i serwis bram</h3>
+        <p>Usługi spawalnicze na zamówienie i serwis bram, które już stoją na posesji.</p>
+        <span class="svc-link">Więcej <span class="arr" aria-hidden="true">&rarr;</span></span>
+      </a>
     </div>
   </div>
 </section>
 
-<section class="cta">
+<section class="offer">
   <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Współpraca</span>
-      <h2>Która z usług Cię interesuje?</h2>
-      <p>Napisz, co chcesz zrobić - odpowiemy z propozycją i wyceną.</p>
-    </div>
-    <div class="cta-actions reveal">
-      <a href="kontakt.html" class="btn btn-light">Zapytaj o wycenę <span class="arr">→</span></a>
-      <a href="tel:+48503168373" class="btn btn-ghost btn-ghost-cta">+48 503 168 373</a>
+    <article class="offer-item reveal" id="montaz">
+      <div class="offer-media"><img src="img/g7.jpg" alt="Ogrodzenie z murowanymi słupkami i przęsłami z blachy" loading="lazy" width="1140" height="726" decoding="async"><span class="offer-num">01</span></div>
+      <div class="offer-copy">
+        <h2>Montaż ogrodzeń</h2>
+        <p>Stawiamy ogrodzenia metalowe i panelowe na podmurówce albo na samych słupkach. Pilnujemy równych linii od bramy po ostatnie przęsło i pewnego osadzenia słupków, bo od nich zależy, czy ogrodzenie postoi prosto przez lata.</p>
+        <p>Elementy przywozimy sami i montujemy je na miejscu.</p>
+        <a href="kontakt.html" class="btn btn-primary">Zapytaj o wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </article>
+    <article class="offer-item flip reveal" id="nowoczesne">
+      <div class="offer-media"><img src="img/g2.jpg" alt="Ogrodzenie z pionowych profili na jasnej podmurówce" loading="lazy" width="1536" height="2048" decoding="async"><span class="offer-num">02</span></div>
+      <div class="offer-copy">
+        <h2>Ogrodzenia nowoczesne i panelowe</h2>
+        <p>Pionowe i poziome profile, panele i wzory łamane. Przęsła, bramę i furtkę robimy w jednym wzorze i kolorze, żeby od ulicy całość wyglądała spójnie.</p>
+        <p>Taki płot dobrze pasuje do nowoczesnych domów z płaskim albo prostym dachem.</p>
+        <a href="kontakt.html" class="btn btn-primary">Zapytaj o wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </article>
+    <article class="offer-item reveal" id="kute">
+      <div class="offer-media"><img src="img/g4.jpg" alt="Kuta brama dwuskrzydłowa między ceglanymi słupami" loading="lazy" width="1600" height="1066" decoding="async"><span class="offer-num">03</span></div>
+      <div class="offer-copy">
+        <h2>Ogrodzenia kute</h2>
+        <p>Klasyka z kutymi detalami: liście, ślimaki, grot na zakończeniu pręta. Dobrze wygląda przy domach w tradycyjnym stylu i przy posesjach z murowanymi słupkami.</p>
+        <p>Wzór dobieramy razem z Tobą, tak żeby ogrodzenie, brama i furtka tworzyły jeden komplet.</p>
+        <a href="kontakt.html" class="btn btn-primary">Zapytaj o wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </article>
+    <article class="offer-item flip reveal" id="bramy">
+      <div class="offer-media"><img src="img/g5.jpg" alt="Brama kuta dwuskrzydłowa z motywem liści" loading="lazy" width="1328" height="968" decoding="async"><span class="offer-num">04</span></div>
+      <div class="offer-copy">
+        <h2>Bramy wjazdowe</h2>
+        <p>Bramy dwuskrzydłowe i przesuwne z furtką w tym samym wzorze. Robimy je do domów jednorodzinnych, a dla firm także bramy przemysłowe.</p>
+        <p>Zajmujemy się też serwisem bram, które już stoją na posesji.</p>
+        <a href="kontakt.html" class="btn btn-primary">Zapytaj o wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="why" style="padding-top:0">
+  <div class="wrap">
+    <div class="why-values">
+      <div class="val reveal" id="balustrady" style="scroll-margin-top:110px"><span class="val-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v2.2H2V5Zm1 3h2v11H3V8Zm5 0h2v11H8V8Zm5 0h2v11h-2V8Zm5 0h2v11h-2V8ZM2 19h20v2H2v-2Z"/></svg></span><h3>Balustrady metalowe</h3><p>Balustrady na schody, taras i balkon, dopasowane do wzoru ogrodzenia, żeby dom i posesja tworzyły jedną całość.</p></div>
+      <div class="val reveal" id="spawanie" style="scroll-margin-top:110px"><span class="val-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4Z"/></svg></span><h3>Spawanie i serwis bram</h3><p>Usługi spawalnicze na zamówienie oraz serwis bram, które już stoją. Zadzwoń i opisz, co trzeba zrobić.</p></div>
     </div>
   </div>
 </section>
+
+<section class="vatband">
+  <div class="wrap vatband-inner">
+    <span class="vb-badge">0 zł</span>
+    <p><b>Wycena jest bezpłatna</b> i do niczego nie zobowiązuje. Elementy przywozimy sami i montujemy je u Ciebie.</p>
+    <a href="kontakt.html" class="btn btn-light">Zapytaj o wycenę</a>
+  </div>
+</section>
+
+<section class="ctaband">
+  <div class="wrap reveal">
+    <h2>Która z usług Cię interesuje?</h2>
+    <p>Napisz albo zadzwoń, co chcesz zrobić. Odpowiemy z propozycją i bezpłatną wyceną.</p>
+    <div class="btn-row">
+      <a href="kontakt.html" class="btn btn-accent btn-lg">Zapytaj o wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
+      <a href="tel:+48503168373" class="btn btn-ghost-light btn-lg">Zadzwoń: +48 503 168 373</a>
+    </div>
+  </div>
+</section>
+
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <div class="name">OG-MET Ogrodnik</div>
-        <p>Montujemy ogrodzenia metalowe, panelowe i kute oraz bramy wjazdowe. Przywozimy gotowe elementy i stawiamy je u Ciebie, w powiecie łukowskim i sąsiednich.</p>
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <div class="foot-brand-lock">
+        <span class="foot-logo"><img src="img/logo-znak.jpg" alt="OG-MET Ogrodzenia" width="300" height="300" loading="lazy" decoding="async"></span>
+        <span><b>OG-MET</b><small>Ogrodnik · Wandów</small></span>
       </div>
-      <div class="foot-col">
-        <h4>Nawigacja</h4>
-        <a href="oferta.html">Oferta</a>
-        <a href="realizacje.html">Realizacje</a>
-        <a href="o-nas.html">O nas</a>
-        <a href="kontakt.html">Kontakt</a>
-      </div>
-      <div class="foot-col">
-        <h4>Kontakt</h4>
-        <a href="tel:+48503168373">+48 503 168 373</a>
-        <a href="mailto:r.ogrodnik98@gmail.com">r.ogrodnik98@gmail.com</a>
-        <p>Wandów 22, 21-426 Wandów</p>
+      <p>Ogrodzenia metalowe, panelowe i kute, bramy wjazdowe, balustrady i spawanie. Transport elementów i montaż u klienta.</p>
       <div class="foot-soc">
         <a class="soc" href="https://www.facebook.com/ogmet22/" target="_blank" rel="noopener" aria-label="Facebook - OG-MET Ogrodnik"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" fill="currentColor"/></svg></a>
       </div>
-      </div>
     </div>
-    <div class="foot-bot">
-      <span>© 2026 OG-MET Ogrodnik</span>
-      <span>Projekt strony: <a class="foot-credit" href="https://impulseo.pl" target="_blank" rel="noopener">Impulseo</a></span>
+    <div class="foot-col">
+      <h3>Oferta</h3>
+      <a href="oferta.html#montaz">Montaż ogrodzeń</a>
+      <a href="oferta.html#nowoczesne">Ogrodzenia nowoczesne</a>
+      <a href="oferta.html#kute">Ogrodzenia kute</a>
+      <a href="oferta.html#bramy">Bramy wjazdowe</a>
+      <a href="oferta.html#balustrady">Balustrady metalowe</a>
+      <a href="oferta.html#spawanie">Spawanie i serwis bram</a>
+    </div>
+    <div class="foot-col">
+      <h3>Firma</h3>
+      <a href="index.html">Strona główna</a>
+      <a href="o-nas.html">O nas</a>
+      <a href="realizacje.html">Realizacje</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+    <div class="foot-col">
+      <h3>Kontakt</h3>
+      <a href="tel:+48503168373">+48 503 168 373</a>
+      <a href="mailto:r.ogrodnik98@gmail.com">r.ogrodnik98@gmail.com</a>
+      <span class="foot-plain">Wandów 22<br>21-426 Wandów</span>
+      <span class="foot-plain">Powiat łukowski i okolice</span>
     </div>
   </div>
+  <div class="wrap foot-bot">
+    <span>© 2026 OG-MET Ogrodnik · NIP 825-221-39-69</span>
+    <span class="foot-credit">Projekt strony: <a href="https://impulseo.pl" target="_blank" rel="noopener">Impulseo</a></span>
+  </div>
 </footer>
-<div class="sticky-call"><a class="sc-call" href="tel:+48503168373"><svg class="ico-tel" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z" fill="currentColor"/></svg> Zadzwoń</a><a class="sc-quote" href="kontakt.html">Zadzwoń teraz</a></div>
+
+<div class="sticky-call">
+  <a class="sc-call" href="tel:+48503168373"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z"/></svg> Zadzwoń</a>
+  <a class="sc-quote" href="kontakt.html">Bezpłatna wycena</a>
+</div>
+
 <div class="demo-wazne" data-do="2026-12-06" data-cykl="3" hidden><svg class="dw-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.6" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.2V12l3.3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="dw-txt"></span></div>
 
-<script src="assets/main.js"></script>
+<script src="assets/main.js?v=kmk1"></script>
 </body>
 </html>

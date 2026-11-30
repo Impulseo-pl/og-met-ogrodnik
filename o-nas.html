@@ -2,6 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="UTF-8">
+<meta name="theme-color" content="#b21e28">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>O nas - OG-MET Ogrodnik</title>
 <meta name="description" content="OG-MET z Wandowa - ogrodzenia metalowe, panelowe i kute, bramy wjazdowe, balustrady i spawanie. Transport i montaż u klienta, darmowa wycena. Powiat łukowski i okolice. Telefon 503 168 373.">
@@ -19,94 +20,171 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=abe8d98e">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=kmk1">
 </head>
+
 <body>
 
-<header class="nav">
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="tb-left">
+      <span class="tb-item"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg> Wandów · powiat łukowski i okolice</span>
+      <span class="tb-item tb-extra"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.2 14.2-4-4 1.4-1.4 2.6 2.6 5.6-5.6 1.4 1.4-7 7Z"/></svg> Bezpłatna wycena, transport i montaż</span>
+    </div>
+    <div class="tb-right">
+      <a class="tb-item tb-extra" href="mailto:r.ogrodnik98@gmail.com"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg> r.ogrodnik98@gmail.com</a>
+      <a class="tb-item tb-phone" href="tel:+48503168373"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z"/></svg> +48 503 168 373</a>
+    </div>
+  </div>
+</div>
+
+<header class="nav" id="nav">
   <div class="wrap nav-inner">
-    <a class="brand brand-has-logo" href="index.html"><img class="brand-logo" src="img/logo.jpg" alt="OG-MET Ogrodnik" width="720" height="720" decoding="async"></a>
-    <nav class="nav-links">
+    <a class="brand" href="index.html" aria-label="OG-MET Ogrodnik - strona główna">
+      <img class="brand-logo" src="img/logo-znak.jpg" alt="OG-MET Ogrodzenia - logo" width="300" height="300" decoding="async">
+      <span class="brand-txt"><b>OG-MET</b><span class="sub">Ogrodzenia · Wandów</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Strona główna</a>
+      <a href="o-nas.html" class="active">O nas</a>
       <a href="oferta.html">Oferta</a>
       <a href="realizacje.html">Realizacje</a>
-      <a href="o-nas.html" class="active" aria-current="page">O nas</a>
       <a href="kontakt.html">Kontakt</a>
-      <a href="tel:+48503168373" class="btn btn-accent">Zadzwoń +48 503 168 373</a>
+      <a href="kontakt.html" class="btn btn-accent nav-cta">Bezpłatna wycena</a>
     </nav>
-    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="nav-toggle" id="navToggle" aria-label="Otwórz menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<main>
+<main id="top">
+
 <section class="pagehead">
-  <img src="img/g9.jpg" alt="OG-MET Ogrodnik - Poznaj naszą ekipę" width="1600" height="1066" decoding="async">
+  <img src="img/g9.jpg" alt="Ogrodzenie z poziomych profili widziane z tarasu" width="1600" height="1066" decoding="async">
   <div class="wrap">
-    <span class="eyebrow">O nas</span>
-    <h1>Poznaj naszą ekipę</h1>
-    <p>Montujemy ogrodzenia metalowe, panelowe i kute oraz bramy wjazdowe. Przywozimy gotowe elementy i stawiamy je u Ciebie, w powiecie łukowskim i sąsiednich.</p>
+    <span class="eyebrow">O nas</span>
+    <h1>O nas - ogrodzenia z Wandowa</h1>
+    <p>Firma z powiatu łukowskiego z 25-letnim doświadczeniem w ogrodzeniach i bramach.</p>
   </div>
 </section>
-<section>
-  <div class="wrap split">
-    <div class="split-art reveal"><img src="img/g10.jpg" alt="OG-MET Ogrodnik" loading="lazy" width="1510" height="954" decoding="async"></div>
-    <div class="split-copy reveal">
-      <h2>25 lat przy ogrodzeniach</h2>
-      <p class="muted">OG-MET to firma z Wandowa w powiecie łukowskim. Od 25 lat robimy ogrodzenia i bramy, które dobrze wyglądają i działają latami bez nerwów i poprawek.</p>
-      <p class="muted">Najwięcej realizacji mamy w powiecie łukowskim, ale jeździmy też do powiatu siedleckiego, garwolińskiego, mińskiego i ryckiego. Elementy przywozimy sami i montujemy na miejscu, a z klientem jesteśmy w kontakcie na każdym etapie.</p>
+<nav class="crumbs" aria-label="okruszki"><div class="wrap crumbs-inner">
+  <a href="index.html">Strona główna</a><span class="sep">/</span>
+  <span aria-current="page">O nas</span>
+</div></nav>
+
+<section class="promise">
+  <div class="wrap promise-grid">
+    <div class="promise-media reveal">
+      <img src="img/g10.jpg" alt="Metalowe ogrodzenie z bramą przy domu z cegły" loading="lazy" width="1510" height="954" decoding="async">
+      <div class="promise-badge"><b>25 lat</b><span>w branży</span></div>
+    </div>
+    <div class="promise-copy reveal">
+      <span class="eyebrow">Kim jesteśmy</span>
+      <h2>25 lat przy ogrodzeniach i bramach</h2>
+      <p>OG-MET to firma z Wandowa w powiecie łukowskim. Robimy ogrodzenia i bramy, które dobrze wyglądają i działają latami, bez nerwów i poprawek.</p>
+      <p>Montujemy ogrodzenia metalowe, panelowe i kute, bramy wjazdowe i przemysłowe oraz balustrady, a na zamówienie robimy też usługi spawalnicze. Elementy przywozimy sami i montujemy na miejscu, a z klientem jesteśmy w kontakcie na każdym etapie.</p>
+      <a href="oferta.html" class="btn btn-primary">Zobacz ofertę <span class="arr" aria-hidden="true">&rarr;</span></a>
     </div>
   </div>
 </section>
 
-
-<section class="cta">
+<section class="services">
   <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Współpraca</span>
-      <h2>Masz robotę do zrobienia? Zapytaj o wycenę</h2>
-      <p>Bez zobowiązań - opowiedz, co trzeba zrobić, a my podpowiemy jak i wycenimy.</p>
+    <div class="head center reveal">
+      <span class="eyebrow">Dlaczego warto</span>
+      <h2>Za co cenią nas klienci</h2>
+      <p>Najczęściej słyszymy cztery rzeczy: dokładność, zaangażowanie, dobra cena i trwałość wykonania.</p>
     </div>
-    <div class="cta-actions reveal">
-      <a href="kontakt.html" class="btn btn-light">Zapytaj o wycenę <span class="arr">→</span></a>
-      <a href="tel:+48503168373" class="btn btn-ghost btn-ghost-cta">+48 503 168 373</a>
+    <div class="why-values vals-4">
+      <div class="val reveal"><span class="val-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 6H3c-1.1 0-2 .9-2 2v8c0 1.1.9 2 2 2h18c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2Zm0 10H3V8h2v4h2V8h2v4h2V8h2v4h2V8h2v4h2V8h2v8Z"/></svg></span><h3>Dokładność</h3><p>Równe linie, estetyczne wykończenie i pewny montaż słupków i przęseł.</p></div>
+      <div class="val reveal"><span class="val-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4-6 6Z"/></svg></span><h3>Trwałość</h3><p>Ogrodzenie i brama na lata, bez nerwów i poprawek po kilku sezonach.</p></div>
+      <div class="val reveal"><span class="val-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 11.6l-9-9C12 2.2 11.5 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .6.2 1.1.6 1.4l9 9c.4.4.9.6 1.4.6s1-.2 1.4-.6l7-7c.4-.4.6-.9.6-1.4s-.2-1.1-.6-1.4ZM5.5 7C4.7 7 4 6.3 4 5.5S4.7 4 5.5 4 7 4.7 7 5.5 6.3 7 5.5 7Z"/></svg></span><h3>Atrakcyjna cena</h3><p>Solidna jakość bez przepłacania. Wycena jest bezpłatna.</p></div>
+      <div class="val reveal"><span class="val-ico" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3 1.34 3 3 3Zm-8 0c1.66 0 3-1.34 3-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3Zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5C15 14.17 10.33 13 8 13Zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5Z"/></svg></span><h3>Zaangażowanie</h3><p>Sprawny przebieg prac i kontakt z nami na każdym etapie.</p></div>
     </div>
   </div>
 </section>
+
+<section class="section">
+  <div class="wrap wrap-narrow">
+    <div class="head center reveal">
+      <span class="eyebrow">Obszar działania</span>
+      <h2>Skąd dojeżdżamy</h2>
+    </div>
+    <div class="prose full reveal" style="text-align:center">
+      <p>Siedzibę mamy w Wandowie. Najwięcej ogrodzeń stawiamy w powiecie łukowskim, ale dojeżdżamy też do sąsiednich powiatów: siedleckiego, garwolińskiego, mińskiego i ryckiego.</p>
+      <ul class="area-list">
+        <li class="area-chip main">Powiat łukowski</li>
+        <li class="area-chip">Powiat siedlecki</li>
+        <li class="area-chip">Powiat garwoliński</li>
+        <li class="area-chip">Powiat miński</li>
+        <li class="area-chip">Powiat rycki</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="ctaband">
+  <div class="wrap reveal">
+    <h2>Masz ogrodzenie do postawienia?</h2>
+    <p>Bez zobowiązań: opowiedz, co trzeba zrobić, a podpowiemy rozwiązanie i przygotujemy wycenę.</p>
+    <div class="btn-row">
+      <a href="kontakt.html" class="btn btn-accent btn-lg">Zapytaj o wycenę <span class="arr" aria-hidden="true">&rarr;</span></a>
+      <a href="tel:+48503168373" class="btn btn-ghost-light btn-lg">Zadzwoń: +48 503 168 373</a>
+    </div>
+  </div>
+</section>
+
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <div class="name">OG-MET Ogrodnik</div>
-        <p>Montujemy ogrodzenia metalowe, panelowe i kute oraz bramy wjazdowe. Przywozimy gotowe elementy i stawiamy je u Ciebie, w powiecie łukowskim i sąsiednich.</p>
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <div class="foot-brand-lock">
+        <span class="foot-logo"><img src="img/logo-znak.jpg" alt="OG-MET Ogrodzenia" width="300" height="300" loading="lazy" decoding="async"></span>
+        <span><b>OG-MET</b><small>Ogrodnik · Wandów</small></span>
       </div>
-      <div class="foot-col">
-        <h4>Nawigacja</h4>
-        <a href="oferta.html">Oferta</a>
-        <a href="realizacje.html">Realizacje</a>
-        <a href="o-nas.html">O nas</a>
-        <a href="kontakt.html">Kontakt</a>
-      </div>
-      <div class="foot-col">
-        <h4>Kontakt</h4>
-        <a href="tel:+48503168373">+48 503 168 373</a>
-        <a href="mailto:r.ogrodnik98@gmail.com">r.ogrodnik98@gmail.com</a>
-        <p>Wandów 22, 21-426 Wandów</p>
+      <p>Ogrodzenia metalowe, panelowe i kute, bramy wjazdowe, balustrady i spawanie. Transport elementów i montaż u klienta.</p>
       <div class="foot-soc">
         <a class="soc" href="https://www.facebook.com/ogmet22/" target="_blank" rel="noopener" aria-label="Facebook - OG-MET Ogrodnik"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" fill="currentColor"/></svg></a>
       </div>
-      </div>
     </div>
-    <div class="foot-bot">
-      <span>© 2026 OG-MET Ogrodnik</span>
-      <span>Projekt strony: <a class="foot-credit" href="https://impulseo.pl" target="_blank" rel="noopener">Impulseo</a></span>
+    <div class="foot-col">
+      <h3>Oferta</h3>
+      <a href="oferta.html#montaz">Montaż ogrodzeń</a>
+      <a href="oferta.html#nowoczesne">Ogrodzenia nowoczesne</a>
+      <a href="oferta.html#kute">Ogrodzenia kute</a>
+      <a href="oferta.html#bramy">Bramy wjazdowe</a>
+      <a href="oferta.html#balustrady">Balustrady metalowe</a>
+      <a href="oferta.html#spawanie">Spawanie i serwis bram</a>
+    </div>
+    <div class="foot-col">
+      <h3>Firma</h3>
+      <a href="index.html">Strona główna</a>
+      <a href="o-nas.html">O nas</a>
+      <a href="realizacje.html">Realizacje</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+    <div class="foot-col">
+      <h3>Kontakt</h3>
+      <a href="tel:+48503168373">+48 503 168 373</a>
+      <a href="mailto:r.ogrodnik98@gmail.com">r.ogrodnik98@gmail.com</a>
+      <span class="foot-plain">Wandów 22<br>21-426 Wandów</span>
+      <span class="foot-plain">Powiat łukowski i okolice</span>
     </div>
   </div>
+  <div class="wrap foot-bot">
+    <span>© 2026 OG-MET Ogrodnik · NIP 825-221-39-69</span>
+    <span class="foot-credit">Projekt strony: <a href="https://impulseo.pl" target="_blank" rel="noopener">Impulseo</a></span>
+  </div>
 </footer>
-<div class="sticky-call"><a class="sc-call" href="tel:+48503168373"><svg class="ico-tel" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z" fill="currentColor"/></svg> Zadzwoń</a><a class="sc-quote" href="kontakt.html">Zadzwoń teraz</a></div>
+
+<div class="sticky-call">
+  <a class="sc-call" href="tel:+48503168373"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2Z"/></svg> Zadzwoń</a>
+  <a class="sc-quote" href="kontakt.html">Bezpłatna wycena</a>
+</div>
+
 <div class="demo-wazne" data-do="2026-12-06" data-cykl="3" hidden><svg class="dw-ico" width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.6" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.2V12l3.3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="dw-txt"></span></div>
 
-<script src="assets/main.js"></script>
+<script src="assets/main.js?v=kmk1"></script>
 </body>
 </html>
